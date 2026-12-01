@@ -18,6 +18,8 @@ Cartões de acesso, em duas linhas:
 | 2 | **Modelo 3D interativo** | Bloco 3D com topografia, unidades, soleiras/diques e ferramenta de corte |
 | 2 | **Zoom 3D** | Cinco blocos 3D de detalhe (quatro recortes e o Horst esquemático) com corte nos eixos X/Y |
 | 2 | **3D regional** | Panorama 3D do norte de SC com relevo, lineamentos, poços e rosetas de direção |
+| 3 | **Modelo Plumbing System** | Bloco 3D com os grupos Alto-Ti e Baixo-Ti; geometria em profundidade esquemática e ordem de corte como hipótese de trabalho |
+| 3 | **GeoWorld** | Globo interativo com vulcões, placas, zonas tectônicas e linhas de costa de 0 a 150 Ma |
 
 Inclui ainda a síntese da identidade visual do projeto (paleta, regras de uso e tipografia).
 
