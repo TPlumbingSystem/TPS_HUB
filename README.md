@@ -118,3 +118,7 @@ A **Caroline Müller**, pelos dados de laboratório do LABLAM/UFSC, produzidos c
 
 **Afonso Henrique de Jesus** — Mestrado em Geologia, Universidade Federal de Santa Catarina (UFSC).
 Projeto: *Architecture and Geochemical Evolution of the Taió Intrusive Plumbing System* (Taió, SC — Bacia do Paraná).
+
+## Alterações de 26/12/2026
+
+Card "Seção 2D" passou a apontar para a **Seção 2D livre**; Zoom 3D só com detalhe; Dashboard com volumes, estereograma e rosetas. O Modelo Plumbing System ganhou o botão "Seção 2D ↗".
