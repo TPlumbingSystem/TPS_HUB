@@ -16,7 +16,7 @@ Oito cartões de acesso, quatro por linha (duas linhas):
 | 1 | **Dashboard** | Painel geoquímico: diagramas de classificação, critérios de Peate, ETR, Harker e mapa sincronizado |
 | 1 | **Seção 2D livre** | Até duas seções traçadas por você sobre o mapa, com relevo, camadas, intrusivas, estruturas, pontos de campo e geoquímica; exporta a figura. Leva à *Seção regional* |
 | 1 | **Modelo 3D interativo** | Bloco 3D com topografia, unidades, soleiras/diques e ferramenta de corte |
-| 2 | **Zoom 3D** | Blocos 3D de detalhe (Bela Vista, Pechincha, Domínio norte; Horst e Domínio sul em página própria) com corte nos eixos X/Y |
+| 2 | **Zoom 3D** | Blocos 3D de detalhe (Bela Vista, Pechincha, Domínio norte e Domínio sul; o Horst em página própria) com corte nos eixos X/Y |
 | 2 | **3D regional** | Panorama 3D do norte de SC com relevo, lineamentos, poços, rosetas de direção e o bloco da Bacia do Paraná (camadas dos poços ANP; botão *Abrir seção dos poços*) |
 | 2 | **Modelo Plumbing System** | Modelo fotorealista (texturas geradas por IA, ilustrativas; botão para o Modelo Evolutivo) com os grupos Alto-Ti e Baixo-Ti; geometria em profundidade esquemática e ordem de corte como hipótese de trabalho. Repositório próprio |
 | 2 | **GeoWorld** | Paleomapa animado (Taió de 300 Ma até hoje), correlação exploratória Paraná–Etendeka. Repositório próprio |
