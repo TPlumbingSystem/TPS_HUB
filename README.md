@@ -8,18 +8,18 @@ Página inicial estática que reúne as aplicações web do projeto de modelagem
 
 ## Conteúdo
 
-Cartões de acesso, em duas linhas:
+Oito cartões de acesso, quatro por linha (duas linhas):
 
 | Linha | Aplicação | Descrição |
 |---|---|---|
 | 1 | **Webmap** | Mapa Leaflet em tela cheia com geologia, estruturas, poços, geoquímica e camadas de referência |
 | 1 | **Dashboard** | Painel geoquímico: diagramas de classificação, critérios de Peate, ETR, Harker e mapa sincronizado |
-| 1 | **Seção 2D interativa** | Mapa em planta + seção transversal sincronizados, com linhas de corte livres e traçados fixos |
-| 2 | **Modelo 3D interativo** | Bloco 3D com topografia, unidades, soleiras/diques e ferramenta de corte |
-| 2 | **Zoom 3D** | Cinco blocos 3D de detalhe (quatro recortes e o Horst esquemático) com corte nos eixos X/Y |
-| 2 | **3D regional** | Panorama 3D do norte de SC com relevo, lineamentos, poços e rosetas de direção |
-| 3 | **Modelo Plumbing System** | Bloco 3D com os grupos Alto-Ti e Baixo-Ti; geometria em profundidade esquemática e ordem de corte como hipótese de trabalho |
-| 3 | **GeoWorld** | Globo interativo com vulcões, placas, zonas tectônicas e linhas de costa de 0 a 150 Ma |
+| 1 | **Seção 2D livre** | Até duas seções traçadas por você sobre o mapa, com relevo, camadas, intrusivas, estruturas, pontos de campo e geoquímica; exporta a figura. Leva à *Seção regional* |
+| 1 | **Modelo 3D interativo** | Bloco 3D com topografia, unidades, soleiras/diques e ferramenta de corte |
+| 2 | **Zoom 3D** | Blocos 3D de detalhe (Bela Vista, Pechincha, Domínio norte; Horst e Domínio sul em página própria) com corte nos eixos X/Y |
+| 2 | **3D regional** | Panorama 3D do norte de SC com relevo, lineamentos, poços, rosetas de direção e o bloco da Bacia do Paraná (camadas dos poços ANP; botão *Abrir seção dos poços*) |
+| 2 | **Modelo Plumbing System** | Modelo fotorealista (texturas geradas por IA, ilustrativas) com os grupos Alto-Ti e Baixo-Ti; geometria em profundidade esquemática e ordem de corte como hipótese de trabalho. Repositório próprio |
+| 2 | **GeoWorld** | Paleomapa animado (Taió de 300 Ma até hoje), correlação exploratória Paraná–Etendeka e o Modelo Evolutivo. Repositório próprio |
 
 Inclui ainda a síntese da identidade visual do projeto (paleta, regras de uso e tipografia).
 
@@ -30,13 +30,13 @@ Inclui ainda a síntese da identidade visual do projeto (paleta, regras de uso e
 | [Hub](https://tplumbingsystem.github.io/TPS_HUB/) | Página inicial |
 | [Webmap](https://tplumbingsystem.github.io/TPS_WEBM/webmap_taio.html) | Mapa interativo |
 | [Dashboard geoquímico](https://tplumbingsystem.github.io/TPS_DASH/dashboard_geoquimico.html) | Diagramas e mapa sincronizados |
-| [Seção 2D](https://tplumbingsystem.github.io/TPS_SEC2D/secao_interativa.html) | Seções transversais |
+| [Seção 2D livre](https://tplumbingsystem.github.io/TPS_SEC2D/secao_livre.html) | Seções transversais traçadas sobre o mapa |
+| [Seção regional](https://tplumbingsystem.github.io/TPS_SEC2D/secao_regional.html) | Esquema da Bacia do Paraná e seção dos poços ANP de SC |
 | [Modelo 3D](https://tplumbingsystem.github.io/TPS_MOD3D/viewer_3d_taio.html) | Bloco 3D com corte |
-| [Modelo Plumbing System](https://tplumbingsystem.github.io/TPS_MOD3D/modelo_plumbing_system.html) | Grupos Alto-Ti e Baixo-Ti |
+| [Modelo Plumbing System](https://thubaraleii.github.io/modelo_plumbing_system/modelo_plumbing_system.html) | Grupos Alto-Ti e Baixo-Ti |
 | [Modelo Evolutivo](https://thubaraleii.github.io/paleo_evolution/modelo_evolutivo.html) | Animação da colocação das intrusivas (hipótese de trabalho) |
 | [Zoom 3D](https://thubaraleii.github.io/ZOOM3D/zooms_3d_taio.html) | Recortes de detalhe e Horst esquemático |
-| [3D regional (panorama)](https://thubaraleii.github.io/PANORAMA/panorama_3d_taio.html) | Norte de Santa Catarina e rosetas |
-| [Recorte regional (furos)](https://thubaraleii.github.io/ZOOM3D/regional_furos_3d.html) | Poços e superfícies das unidades |
+| [3D regional (panorama)](https://thubaraleii.github.io/PANORAMA/panorama_3d_taio.html) | Norte de Santa Catarina, rosetas e o bloco da Bacia do Paraná (seção dos poços) |
 | [Paleomapa](https://thubaraleii.github.io/geoword/reconstrucao_regional.html) | Posição de Taió de 300 Ma até hoje |
 
 ## Identidade visual
@@ -122,3 +122,7 @@ Projeto: *Architecture and Geochemical Evolution of the Taió Intrusive Plumbing
 ## Alterações de 26/12/2026
 
 Card "Seção 2D" passou a apontar para a **Seção 2D livre**; Zoom 3D só com detalhe; Dashboard com volumes, estereograma e rosetas. O Modelo Plumbing System ganhou o botão "Seção 2D ↗".
+
+## Alterações de 27/12/2026
+
+Grade de 4 cartões por linha. O modelo fotorealista passou para o cartão Plumbing System (repositório próprio) e o Paleomapa e o Modelo Evolutivo para o GeoWorld (repositório próprio); saíram os atalhos que repetiam essas páginas dentro do Zoom 3D e do 3D regional. O recorte regional dos furos foi incorporado ao 3D regional como bloco da Bacia do Paraná. Nova página *Seção regional* (esquema de Milani e Zalán, 1998, digitalizado, e seção dos poços ANP).
