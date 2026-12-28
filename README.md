@@ -18,8 +18,8 @@ Oito cartões de acesso, quatro por linha (duas linhas):
 | 1 | **Modelo 3D interativo** | Bloco 3D com topografia, unidades, soleiras/diques e ferramenta de corte |
 | 2 | **Zoom 3D** | Blocos 3D de detalhe (Bela Vista, Pechincha, Domínio norte; Horst e Domínio sul em página própria) com corte nos eixos X/Y |
 | 2 | **3D regional** | Panorama 3D do norte de SC com relevo, lineamentos, poços, rosetas de direção e o bloco da Bacia do Paraná (camadas dos poços ANP; botão *Abrir seção dos poços*) |
-| 2 | **Modelo Plumbing System** | Modelo fotorealista (texturas geradas por IA, ilustrativas) com os grupos Alto-Ti e Baixo-Ti; geometria em profundidade esquemática e ordem de corte como hipótese de trabalho. Repositório próprio |
-| 2 | **GeoWorld** | Paleomapa animado (Taió de 300 Ma até hoje), correlação exploratória Paraná–Etendeka e o Modelo Evolutivo. Repositório próprio |
+| 2 | **Modelo Plumbing System** | Modelo fotorealista (texturas geradas por IA, ilustrativas; botão para o Modelo Evolutivo) com os grupos Alto-Ti e Baixo-Ti; geometria em profundidade esquemática e ordem de corte como hipótese de trabalho. Repositório próprio |
+| 2 | **GeoWorld** | Paleomapa animado (Taió de 300 Ma até hoje), correlação exploratória Paraná–Etendeka. Repositório próprio |
 
 Inclui ainda a síntese da identidade visual do projeto (paleta, regras de uso e tipografia).
 
@@ -125,4 +125,4 @@ Card "Seção 2D" passou a apontar para a **Seção 2D livre**; Zoom 3D só com 
 
 ## Alterações de 27/12/2026
 
-Grade de 4 cartões por linha. O modelo fotorealista passou para o cartão Plumbing System (repositório próprio) e o Paleomapa e o Modelo Evolutivo para o GeoWorld (repositório próprio); saíram os atalhos que repetiam essas páginas dentro do Zoom 3D e do 3D regional. O recorte regional dos furos foi incorporado ao 3D regional como bloco da Bacia do Paraná. Nova página *Seção regional* (esquema de Milani e Zalán, 1998, digitalizado, e seção dos poços ANP).
+Grade de 4 cartões por linha. O modelo fotorealista passou para o cartão Plumbing System (repositório próprio) e o Paleomapa para o GeoWorld (repositório próprio); o Modelo Evolutivo ficou acessível pelo próprio modelo fotorealista; saíram os atalhos que repetiam essas páginas dentro do Zoom 3D e do 3D regional. O recorte regional dos furos foi incorporado ao 3D regional como bloco da Bacia do Paraná. Nova página *Seção regional* (esquema de Milani e Zalán, 1998, digitalizado, e seção dos poços ANP).
